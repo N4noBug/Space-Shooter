@@ -1,0 +1,93 @@
+/* ---------------- BODY ---------------- */
+body {
+    margin: 0;
+    background: black;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* ---------------- CANVAS ---------------- */
+canvas {
+    display: none;
+    margin: 20px auto;
+    background-color: black;
+    border: 2px solid black;
+}
+
+/* ---------------- MENU ---------------- */
+#menu {
+    margin-top: 100px;
+}
+
+.title {
+    font-size: 60px;
+    margin-top: 40px;
+    letter-spacing: 4px;
+}
+
+/* ---------------- DIFFICULTY CONTAINER ---------------- */
+.difficulty-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 80px;
+}
+
+/* ---------------- KORT ---------------- */
+.difficulty-card {
+    width: 200px;          /* kvadrat */
+    height: 200px;         /* kvadrat */
+    cursor: pointer;
+    transition: transform 0.3s;
+    display: flex;
+}
+
+/* ---------------- INRE KORT ---------------- */
+.card-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;      /* text vertikalt centrerad */
+    align-items: center;         /* text horisontellt centrerad */
+    justify-content: center;
+    border: 5px solid;           /* kantfärg via klass */
+    background-image: url('images/background.png'); /* bakgrund */
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    padding: 10px;
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 0 8px black;
+    text-align: center;
+}
+
+/* ---------------- KANTFÄRG OCH GLOW ---------------- */
+.easy-border {
+    border-color: #00ff00;          /* grön kant */
+    box-shadow: 0 0 15px #00ff00;   /* glow på kanten */
+}
+
+.medium-border {
+    border-color: #ffcc00;          /* orange/gul kant */
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+.hard-border {
+    border-color: #ff0000;          /* röd kant */
+    box-shadow: 0 0 15px #ff0000;
+}
+
+/* ---------------- HOVER EFFEKT ---------------- */
+.difficulty-card:hover .card-inner {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px currentColor; /* glow förstärkt på hover */
+}
+
+/* ---------------- TEXT ---------------- */
+.card-inner h2 {
+    margin: 0;
+    pointer-events: none; /* gör så att texten inte blockerar klick på kortet */
+}
